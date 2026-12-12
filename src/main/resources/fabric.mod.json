@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "createtransmission",
+  "version": "${version}",
+  "name": "Create: Transmission (unofficial Create Fly port)",
+  "description": "Adds the Transmission Chain, a slim way to pass rotation between belts. Unofficial 26.3 Fabric port.",
+  "authors": ["SerpensSolida"],
+  "contact": {
+    "homepage": "https://github.com/SerpensSolida/CreateTransmission"
+  },
+  "license": "MIT",
+  "icon": "assets/createtransmission/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.serpenssolida.createtransmission.CreateTransmission"],
+    "client": ["com.serpenssolida.createtransmission.client.CreateTransmissionClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.3- <26.4-",
+    "fabric-api": "*",
+    "create": ">=6.0.9-3 <6.1.0"
+  }
+}

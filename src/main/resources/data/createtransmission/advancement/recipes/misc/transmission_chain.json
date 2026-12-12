@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_shaft": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{ "items": "create:shaft" }]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "createtransmission:transmission_chain"
+      }
+    }
+  },
+  "requirements": [["has_the_recipe", "has_shaft"]],
+  "rewards": {
+    "recipes": ["createtransmission:transmission_chain"]
+  }
+}

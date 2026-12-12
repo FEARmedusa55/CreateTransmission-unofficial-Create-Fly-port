@@ -1,0 +1,10 @@
+{
+  "type": "create:deploying",
+  "target": "create:shaft",
+  "ingredient": "minecraft:iron_chain",
+  "results": [
+    {
+      "id": "createtransmission:transmission_chain"
+    }
+  ]
+}
