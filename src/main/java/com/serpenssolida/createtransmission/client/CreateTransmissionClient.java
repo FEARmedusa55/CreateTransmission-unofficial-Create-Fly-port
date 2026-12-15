@@ -7,12 +7,14 @@ import com.zurrtum.create.client.foundation.blockEntity.behaviour.tooltip.Kineti
 import com.zurrtum.create.client.ponder.foundation.PonderIndex;
 import com.zurrtum.create.api.behaviour.BlockEntityBehaviour;
 import net.fabricmc.api.ClientModInitializer;
+import net.minecraft.resources.Identifier;
 
 public class CreateTransmissionClient implements ClientModInitializer
 {
 	@Override
 	public void onInitializeClient()
 	{
+		OverlaySpriteSource.register(Identifier.fromNamespaceAndPath("createtransmission", "overlay"));
 		CTModels.init();
 		CTSpriteShifts.init();
 		AllBlockEntityRenders.visual(CTBlockEntities.TRANSMISSION_CHAIN, TransmissionChainRenderer::new, TransmissionChainVisual::new);

@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "type": "createtransmission:overlay",
+      "base": "create:block/belt",
+      "overlay": "createtransmission:overlay/block/chain",
+      "id": "createtransmission:block/chain"
+    },
+    {
+      "type": "createtransmission:overlay",
+      "base": "create:block/belt_scroll",
+      "overlay": "createtransmission:overlay/block/chain_scroll",
+      "id": "createtransmission:block/chain_scroll"
+    },
+    {
+      "type": "createtransmission:overlay",
+      "base": "create:block/belt",
+      "overlay": "createtransmission:overlay/block/transmission_chain",
+      "id": "createtransmission:block/transmission_chain"
+    }
+  ]
+}

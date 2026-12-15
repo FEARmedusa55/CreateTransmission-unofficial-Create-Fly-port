@@ -1,0 +1,14 @@
+{
+ "chain": {
+  "create": "block/belt",
+  "sha1": "687302f1c50c22933a7945871211244aed582409"
+ },
+ "chain_scroll": {
+  "create": "block/belt_scroll",
+  "sha1": "6d388d4c3100f3127ba26cdbcd3749620a45e97a"
+ },
+ "transmission_chain": {
+  "create": "block/belt",
+  "sha1": "687302f1c50c22933a7945871211244aed582409"
+ }
+}

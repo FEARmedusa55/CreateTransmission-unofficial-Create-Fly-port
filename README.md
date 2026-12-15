@@ -9,10 +9,9 @@
 > - **Started from:** [SerpensSolida/CreateTransmission](https://github.com/SerpensSolida/CreateTransmission) 1.2.2 (NeoForge 1.21.1)
 > - **Changes:** ported to Fabric 26.3 and Create Fly 6.0.9-3; the server config is now `config/createtransmission.properties`
 > - **Testing:** rotation checked on a test server; drawing, encasing and Ponder checked on a test client; not yet played by a person
-> - **Art:** the original mod's. The chain textures are edited from Create's belt textures, used under Create's earlier MIT
->   license (see `LICENSE-Create-textures`).
-> - **License:** MIT, as before (see `LICENSE`). The chain textures are edited from Create's belt textures, used under
->   Create's earlier MIT license (see `LICENSE-Create-textures`)
+> - **Art:** the original mod's own art. The chain textures are built when the game starts from Create Fly's belt textures
+>   plus a small overlay of the original author's pixels, so no file from Create is in this mod's jar.
+> - **License:** MIT, as before (see `LICENSE`)
 > - **Modified:** December 2026
 
 ## This port
